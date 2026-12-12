@@ -110,7 +110,7 @@ def get_enrollment(enrollment_id: int):
    Return 409 Conflict for a duplicate email.
 """
 @app.post("/enrollments", status_code=status.HTTP_201_CREATED)
-def create(enrollment_data: dict):
+def create_enrollment(enrollment_data: dict):
     # Validate the input data
     validate_enrollment_data(enrollment_data)
     enrollments = readCSV('./enrollments.csv')  
